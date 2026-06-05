@@ -1,0 +1,425 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS E RESETS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0b1120; /* Fundo escuro oficial da plataforma */
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   MENU COMPACTO CORPORATIVO
+   ========================================================================== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 7%;
+    background: rgba(11, 17, 32, 0.8);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #2563eb; /* Linha azul destacando o menu */
+    backdrop-filter: blur(12px);
+}
+
+header h1 {
+    color: #d7da47; /* Azul claro do Portugol */
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.btn-login-menu {
+    margin-top: 0 !important; 
+    padding: 10px 24px !important; 
+    font-size: 15px !important;
+    border-radius: 8px !important;
+    background: #2563eb; /* Azul padrão */
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.btn-login-menu:hover {
+    transform: translateY(-2px) !important;
+    background: #1d4ed8;
+}
+
+/* ==========================================================================
+   HERO (INTRODUÇÃO)
+   ========================================================================== */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 7%;
+}
+
+.hero h2 {
+    font-size: 50px;
+    margin-bottom: 30px;
+    line-height: 1.25;
+    color: #ffffff;
+}
+
+.hero p {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #cbd5e1;
+}
+
+.mini-texto {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #94a3b8 !important;
+}
+
+/* ==========================================================================
+   BOTÕES GERAIS
+   ========================================================================== */
+button {
+    margin-top: 40px;
+    padding: 16px 45px;
+    border: none;
+    border-radius: 12px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    background: #1d4ed8;
+}
+
+/* ==========================================================================
+   SECTIONS GERAIS
+   ========================================================================== */
+section {
+    padding: 120px 7%; 
+}
+
+.sobre, .exemplos, .certificado-secao {
+    background: #111827; /* Variação de fundo escuro */
+}
+
+.sobre h2, .aulas h2, .exemplos h2, .cronograma-secao h2, .certificado-secao h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 42px;
+}
+
+.subtitulo-geral {
+    text-align: center;
+    color: #94a3b8;
+    max-width: 600px;
+    margin: -15px auto 40px auto;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* CUSTOMIZAÇÃO DO SOBRE */
+.sobre .sobre-principal {
+    max-width: 850px;
+    margin: 0 auto 25px auto;
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: justify;
+    color: #cbd5e1;
+}
+
+.sobre .sobre-principal code {
+    background: rgba(96, 165, 250, 0.15);
+    color: #60a5fa;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-family: Consolas, monospace;
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   CRONOGRAMA (Módulos de Aprendizado)
+   ========================================================================== */
+/* CRONOGRAMA ACESSÓRIO */
+.cronograma-secao {
+    background: #0b1120;
+}
+.secao-cabecalho {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 60px auto;
+}
+.secao-cabecalho p {
+    font-size: 17px;
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+.linhas-cronograma {
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+.linha-item {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-left: 5px solid #2563eb; /* Retorna o Azul Corporativo na borda lateral */
+}
+.numero-bloco {
+    background: #2563eb; /* Retorna o Azul de destaque no fundo do número */
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 8px 16px;
+    border-radius: 10px;
+}
+.linha-item h4 {
+    font-size: 20px;
+    color: #60a5fa; /* Mantém o azul claro bonito para o título interno */
+    margin-bottom: 8px;
+}
+.linha-item p {
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 1.6;
+}
+/* ==========================================================================
+   CARDS DE AULAS (Sintaxe de Cores Variadas)
+   ========================================================================== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 18px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s, background 0.3s, border-color 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* Divisão inteligente das cores nos blocos de cards */
+.card:nth-child(1), .card:nth-child(2), .card:nth-child(3) {
+    border-bottom: 4px solid #60a5fa; /* AZUL: Comandos básicos e dados */
+}
+.card:nth-child(4), .card:nth-child(5), .card:nth-child(6) {
+    border-bottom: 4px solid #ef4444; /* VERMELHO: Condições e cálculos matemáticos */
+}
+.card:nth-child(7), .card:nth-child(8), .card:nth-child(9) {
+    border-bottom: 4px solid #eab308; /* AMARELO: Operadores lógicos e escolhas */
+}
+.card:nth-child(11), .card:nth-child(12), .card:nth-child(13) {
+    border-bottom: 4px solid #22c55e; /* VERDE: Estruturas avançadas e laços de repetição */
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #263548;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #ffffff; /* Letras em branco puro para leitura limpa */
+    font-size: 20px;
+}
+
+/* Destaca o título do card com a cor da sua respectiva borda ao passar o mouse */
+.card:nth-child(1):hover h3, .card:nth-child(2):hover h3, .card:nth-child(3):hover h3 { color: #60a5fa; }
+.card:nth-child(4):hover h3, .card:nth-child(5):hover h3, .card:nth-child(6):hover h3 { color: #ef4444; }
+.card:nth-child(7):hover h3, .card:nth-child(8):hover h3, .card:nth-child(9):hover h3 { color: #eab308; }
+.card:nth-child(11):hover h3, .card:nth-child(12):hover h3, .card:nth-child(13):hover h3 { color: #22c55e; }
+
+.card p {
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   CERTIFICADO TEXTO EXTRA
+   ========================================================================== */
+.certificado-conteudo {
+    max-width: 850px;
+    margin: auto;
+    text-align: justify;
+}
+
+.certificado-conteudo p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+/* ==========================================================================
+   CONTAINER DE CÓDIGO (Simulação do Portugol Studio)
+   ========================================================================== */
+.codigo {
+    background: #161b22; /* Fundo grafite escuro idêntico ao Portugol Studio */
+    padding: 35px;
+    margin: 40px auto 0 auto;
+    max-width: 850px;
+    border-radius: 18px;
+    font-family: Consolas, monospace;
+    line-height: 2;
+    overflow-x: auto;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Destaques de Sintaxe Reais do Portugol */
+.rosa { color: #ff79c6; font-weight: bold; }   /* Estruturas (programa, se, para) */
+.azul { color: #8be9fd; }                     /* Tipos (inteiro, cadeia, funcao) */
+.verde { color: #50fa7b; }                    /* Nomes de funções (inicio) */
+.amarelo { color: #f1fa8c; }                  /* Comandos nativos (escreva, leia) */
+.laranja { color: #ffb86c; }                  /* Textos entre aspas */
+
+/* ==========================================================================
+   TELA DE EXIBIÇÃO DA AULA (OVERLAY INTERNO JUSTIFICADO)
+   ========================================================================== */
+.pagina-aula {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #0b1120;
+    z-index: 99999;
+    overflow-y: auto;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+    padding: 0;
+}
+
+.pagina-aula.abrir {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.topo-aula {
+    padding: 25px 7%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: #0b1120;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Botão voltar no vermelho de atenção/saída */
+.voltar {
+    padding: 15px 25px;
+    border-radius: 10px;
+    background: #1e293b;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 0;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.voltar:hover {
+    background: #ef4444; /* Vermelho ao passar o mouse */
+    border-color: #ef4444;
+    transform: translateY(-2px);
+}
+
+.conteudo-aula {
+    padding: 60px 7%;
+    max-width: 850px;
+    margin: auto;
+}
+
+.conteudo-aula h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 15px;
+    color: #60a5fa; /* Azul claro */
+}
+
+/* TEXTO 100% JUSTIFICADO DENTRO DAS LIÇÕES */
+.conteudo-aula p {
+    color: #cbd5e1;
+    line-height: 2;
+    font-size: 18px;
+    margin-bottom: 25px;
+    text-align: justify; /* Justificado perfeitamente */
+}
+
+/* PALAVRAS IMPORTANTES NEGRITADAS COM COR EM DESTAQUE */
+.conteudo-aula strong {
+    color: #60a5fa; /* Destaca as palavras-chave em azul claro */
+    font-weight: bold;
+}
+
+/* BOTÃO DE AVANÇAR DENTRO DO MODAL */
+.btn-proximo {
+    background: #22c55e; /* Verde de avanço */
+    margin-top: 20px;
+}
+.btn-proximo:hover {
+    background: #16a34a;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+footer {
+    text-align: center;
+    padding: 50px;
+    background: #020617;
+    color: #94a3b8;
+    font-size: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}

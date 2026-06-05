@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprenda Portugol - Plataforma Oficial de Lógica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>💡 Aprenda Portugol</h1>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre o Método</a>
+            <a href="#cronograma">Módulos</a>
+            <a href="#aulas">Aulas</a>
+            <a href="#certificado"> Avançar</a>
+            <a href="https://github.com/UNIVALI-LITE/portugol-studio/releases" target="_blank" style="color: #eab308; font-weight: bold;">Baixar Portugol</a>
+        </nav>
+        </nav>
+    </header>
+
+
+    <section class="hero" id="inicio">
+        <div class="hero-text">
+            <h2>Entenda a Lógica de Programação <br> pelo Aprenda Portugol</h2>
+            <p>Descubra os primeiros passos da programação de forma simples, organizada e perfeitamente adaptada para a mente de quem está iniciando.</p>
+            <p class="mini-texto">Construa algoritmos, gerencie tipos de dados, domine estruturas de decisão e prepare-se para o futuro.</p>
+            <button onclick="document.getElementById('cronograma').scrollIntoView({behavior: 'smooth'})">Iniciar </button>
+        </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+        <h2>O que é Portugol?</h2>
+        <p class="sobre-principal">
+            O Portugol não é apenas uma linguagem de codificação, mas sim uma ferramenta pedagógica de alto impacto baseada em <strong>pseudocódigo</strong>. Ele foi desenvolvido estrategicamente para falantes da língua portuguesa eliminarem a sobrecarga cognitiva inicial: aprender a lógica por trás dos computadores sem ter que memorizar regras sintáticas complexas e comandos em inglês simultaneamente.
+        </p>
+        <p class="sobre-principal">
+            Em vez de gastar energia preciosa depurando erros de compilação em ecossistemas rígidos como C++, Java ou Python, o estudante utiliza conceitos familiares como <code>inicio</code>, <code>leia</code>, e <code>escreva</code>, pavimentando um caminho cognitivo ideal e limpo para qualquer futuro engenheiro de software.
+        </p>
+    </section>
+
+    <section class="cronograma-secao" id="cronograma">
+        <div class="secao-cabecalho">
+            <h2>Como Você Vai Aprender</h2>
+            <p>Criamos um caminho passo a passo bem direto ao ponto para garantir que você aprenda a pensar como um programador de forma natural.</p>
+        </div>
+        <div class="linhas-cronograma">
+            <div class="linha-item">
+                <span class="numero-bloco">01</span>
+                <div>
+                    <h4>Aprenda a Pensar como Computador</h4>
+                    <p>Antes de lidar com códigos difíceis, você vai aprender a quebrar problemas do dia a dia em pequenos passos ordenados que o computador consegue entender.</p>
+                </div>
+            </div>
+            <div class="linha-item">
+                <span class="numero-bloco">02</span>
+                <div>
+                    <h4>Organização de Informações</h4>
+                    <p>Entenda de forma prática como guardar dados no seu programa, organizando tudo em variáveis, listas e tabelas para usar quando precisar.</p>
+                </div>
+            </div>
+            <div class="linha-item">
+                <span class="numero-bloco">03</span>
+                <div>
+                    <h4>Código Limpo e Organizado</h4>
+                    <p>Aprenda a dividir seu programa em partes menores e reutilizáveis. Isso deixa o seu código bonito, fácil de ler e muito mais simples de corrigir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <section class="aulas" id="aulas">
+        <h2>Módulos Práticos Disponíveis</h2>
+        <p class="subtitulo-geral">Escolha uma lição abaixo para abrir a explicação completa e ver exemplos práticos de código.</p>
+        <div class="cards">
+            <div class="card" onclick="mostrarAula('variaveis')">
+                <h3>1. Variáveis e Tipos</h3>
+                <p>Descubra como criar gavetas na memória do computador para guardar seus dados.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('escreva')">
+                <h3>2. Comando Escreva</h3>
+                <p>Aprenda a fazer o seu programa conversar com o usuário mostrando textos na tela.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('leia')">
+                <h3>3. Comando Leia</h3>
+                <p>Entenda como receber e guardar informações que o usuário digita pelo teclado.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('se')">
+                <h3>4. Se e Senão</h3>
+                <p>Ensine o seu programa a tomar decisões inteligentes usando caminhos diferentes.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('operadores_aritmeticos')">
+                <h3>5. Operadores Aritméticos</h3>
+                <p>Faça contas matemáticas de somar, dividir e descubra o uso do resto da divisão.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('operadores_relacionais')">
+                <h3>6. Operadores Relacionais</h3>
+                <p>Compare valores e descubra se um número é maior, menor ou igual a outro.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('operadores_logicos')">
+                <h3>7. Operadores Lógicos</h3>
+                <p>Combine várias condições ao mesmo tempo em um teste usando as regras do E, OU e NÃO.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('escolha_caso')">
+                <h3>8. Escolha Caso</h3>
+                <p>Organize menus de opções grandes de forma limpa, elegante e fácil de ler.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('enquanto')">
+                <h3>9. Laço Enquanto</h3>
+                <p>Crie repetições automáticas no código que rodam enquanto uma condição for verdadeira.</p>
+            </div>
+            <div class="card" onclick="shadow" style="display:none;"></div> <div class="card" onclick="mostrarAula('faca_enquanto')">
+                <h3>10. Faça Enquanto</h3>
+                <p>Aprenda a criar um laço de repetição que executa o código ao menos uma vez antes de testar.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('para')">
+                <h3>11. Laço Para</h3>
+                <p>Faça contagens automáticas perfeitas quando você já sabe exatamente quantas vezes quer repetir.</p>
+            </div>
+            <div class="card" onclick="mostrarAula('vetores')">
+                <h3>12. Vetores (Arrays)</h3>
+                <p>Aprenda a guardar uma lista inteira de informações organizadas dentro de uma única variável.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="certificado-secao" id="certificado">
+        <div class="certificado-conteudo">
+            <h2>Pronto para os Próximos Passos</h2>
+            <p>Ao passar por todos os módulos e praticar os conceitos do curso, você vai construir uma base realmente sólida em lógica. Esse é o passo mais importante para quem quer começar a programar.</p>
+            <p>Com essa bagagem, aprender linguagens muito usadas no mercado — como JavaScript, Python, Java ou C — vai se tornar algo natural e muito mais fácil, te dando a confiança necessária para criar seus próprios códigos e projetos do zero.</p>
+        </div>
+    </section>
+
+    <section class="exemplos" id="exemplos">
+        <h2>Padrão de Sintaxe de Documentação</h2>
+        <div class="codigo">
+            <span class="rosa">programa</span> {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;<span class="azul">funcao</span> <span class="verde">inicio</span>() {<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="amarelo">escreva</span>(<span class="laranja">"Algoritmo estruturado executado com sucesso."</span>)<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+            }
+        </div>
+    </section>
+
+    <section class="pagina-aula" id="paginaAula">
+        <div class="topo-aula">
+            <button class="voltar" onclick="fecharAula()">Voltar</button>
+        </div>
+        <div class="conteudo-aula" id="conteudoAula"></div>
+    </section>
+
+    <footer>
+        <p>Website “Aprenda Portugol”. Desenvolvido por Sebastião, Victor, Muxima e Etiando no ano de 2026.<br>
+        No instituto IPOCET. Ambiente Educacional.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
